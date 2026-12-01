@@ -18,10 +18,11 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <div class="topbar">
+  <header class="topbar">
     <a href="index.html">Doğan Arslanoğlu</a>
-  </div>
+  </header>
 
   <div class="frame">
 
@@ -40,9 +41,9 @@
           <ul>
             <li><a href="https://classroomtools.io">classroomtools.io</a></li>
             <li><a href="https://curatewith.art">curatewith.art</a></li>
-            <li><a href="https://lms-app-lime-eight.vercel.app">Cadence LMS</a></li>
-            <li><a href="https://github.com/ohwowgreat/Lockdown-Browser">ExamLock</a></li>
-            <li><a href="https://claude.ai/code/artifact/25b0b117-4acb-43b3-9603-f7df35a4f03b">Reflow</a></li>
+            <li><a href="https://lms.classroomtools.io/">Cadence LMS</a></li>
+            <li><a href="https://exam.classroomtools.io/">ExamLock</a></li>
+            <li><a href="https://reflow.classroomtools.io/">Reflow</a></li>
           </ul>
         </div>
         <div class="group group-extra">
@@ -55,50 +56,61 @@
       </nav>
     </aside>
 
-    <main>
+    <main id="main-content" tabindex="-1">
 
       <section>
-        <p class="kicker">Art and media educator</p>
+        <h1>Art and media educator</h1>
         <p>
-          I teach art, art history, media studies, and design, and I treat my classrooms as
-          places to work out what new media environments mean for the oldest questions in
-          teaching: how young people learn to look closely, read carefully, and make
-          deliberately. Attention, in my classes, is a craft to be practiced rather than a
-          resource to be demanded. In my art history course, essays give way to auction
-          catalogue entries, pitch packages, and journal submissions; in the studio, projects
-          begin with a written intention and end in front of an audience. Students write
-          differently when the reader is someone other than the teacher.
+          I teach art and media, research how digital platforms shape learning, and
+          build classroom software. I want students to learn to direct their own
+          attention. In <a href="research.html#teaching-after-the-feed">Teaching After the Feed</a>,
+          I study what students notice when they follow a sequence and what
+          connections they make when they can revisit and rearrange the same material.
         </p>
         <p>
-          The same instincts make me a builder and a researcher. When a lesson needs an
-          instrument that does not exist, I write it myself, and the results are collected at
-          <a href="https://classroomtools.io">classroomtools.io</a>: small pieces of software
-          for annotating a text together, arranging images into constellations, and seeing
-          where a class looks first.
-          <a href="https://classroomtools.io/research">Teaching After the Feed</a>, an
-          action-research project run inside my own classroom, asks what algorithmic culture
-          changes about all of this.
+          I think <a href="https://www.21clconf.org/presentations/teaching-after-the-feed-the-next-platforms-will-be-built-by-teachers/">teachers can be their own platforms</a>.
+          Building my own tools lets me decide how a course is structured and
+          revise it as I teach. I share the software at
+          <a href="https://classroomtools.io/">classroomtools.io</a> for other
+          teachers to use and adapt.
         </p>
       </section>
 
+      <section class="class-note" id="vermeer">
+        <div>
+          <h2>Notes on Vermeer’s <i>The Milkmaid</i></h2>
+          <p class="date"><time datetime="2026-11-13">13 November 2026</time></p>
+          <p>
+            My students pinned their observations to details in the painting. The first QR
+            code I tested on the projector pointed to my local preview. I changed the link
+            so the class could scan it and add notes to the shared painting from their phones.
+          </p>
+        </div>
+        <a class="board-example" href="https://classroomtools.io/apps/painting-notes/?example=1">
+          <img src="assets/painting-notes-example.jpg" width="720" height="450"
+               alt="Four numbered pins on The Milkmaid correspond to example notes beside the painting." />
+          <span>Try the Painting Notes example</span>
+        </a>
+      </section>
+
       <section>
-        <p class="bold-label">Teaching</p>
-        <table class="list">
+        <h2 id="teaching-heading">Teaching</h2>
+        <table role="table" class="list" aria-labelledby="teaching-heading">
           <tbody>
             <tr>
-              <td class="name"><a href="teaching.html#art-history">Art History</a></td>
+              <th scope="row" class="name"><a href="teaching.html#art-history">Art History</a></th>
               <td class="tagline">Art History, taught through Warburg's Mnemosyne Atlas</td>
             </tr>
             <tr>
-              <td class="name"><a href="teaching.html#media-studies">Cambridge Media Studies</a></td>
+              <th scope="row" class="name"><a href="teaching.html#media-studies">Cambridge Media Studies</a></th>
               <td class="tagline">Film, print, and digital platforms</td>
             </tr>
             <tr>
-              <td class="name"><a href="teaching.html#cambridge-art-design">Cambridge Art &amp; Design</a></td>
+              <th scope="row" class="name"><a href="teaching.html#cambridge-art-design">Cambridge Art &amp; Design</a></th>
               <td class="tagline">Visual research, experimentation, and studio practice</td>
             </tr>
             <tr>
-              <td class="name"><a href="teaching.html#cambridge-digital-media-design">Cambridge Digital Media &amp; Design</a></td>
+              <th scope="row" class="name"><a href="teaching.html#cambridge-digital-media-design">Cambridge Digital Media &amp; Design</a></th>
               <td class="tagline">Photography, moving image, and digital design</td>
             </tr>
           </tbody>
@@ -106,15 +118,19 @@
       </section>
 
       <section>
-        <p class="bold-label">Research</p>
-        <table class="list">
+        <h2 id="research-heading">Research</h2>
+        <table role="table" class="list" aria-labelledby="research-heading">
           <tbody>
             <tr>
-              <td class="name"><a href="research.html#teaching-after-the-feed">Teaching After the Feed</a></td>
+              <th scope="row" class="name"><a href="research.html#teaching-after-the-feed">Teaching After the Feed</a></th>
               <td class="tagline">Action research on teaching in algorithmic culture</td>
             </tr>
             <tr>
-              <td class="name"><a href="research.html#presentations">Course Design in an Age of Algorithmic Attention</a></td>
+              <th scope="row" class="name"><a href="research.html#21clhk-2027">The Next Platforms Will Be Built by Teachers</a></th>
+              <td class="tagline">Upcoming talk at 21CLHK, March 2027</td>
+            </tr>
+            <tr>
+              <th scope="row" class="name"><a href="research.html#course-design-workshop">Course Design in an Age of Algorithmic Attention</a></th>
               <td class="tagline">A workshop on designing courses that hold attention</td>
             </tr>
           </tbody>
@@ -122,44 +138,53 @@
       </section>
 
       <section>
-        <p class="bold-label">Software</p>
-        <table class="list">
+        <h2 id="software-heading">Software</h2>
+        <table role="table" class="list tools" aria-labelledby="software-heading">
           <tbody>
             <tr>
-              <td class="name"><a href="https://closereading.classroomtools.io">Close Reading</a></td>
-              <td class="tagline">Structured visual analysis before interpretation</td>
-              <td class="status"><span class="dot live"></span><span class="state">Live</span></td>
+              <th scope="row" class="name"><a href="https://classroomtools.io/apps/painting-notes/">Painting Notes</a></th>
+              <td class="tagline">Pin observations and questions to details in a painting</td>
+              <td class="status"><span class="dot live" aria-hidden="true"></span><span class="state">Live</span></td>
             </tr>
             <tr>
-              <td class="name"><a href="https://constellation.classroomtools.io">Constellation Board</a></td>
+              <th scope="row" class="name"><a href="https://classroomtools.io/apps/scene-notes/">Scene Notes</a></th>
+              <td class="tagline">Keep timestamped notes during a film screening</td>
+              <td class="status"><span class="dot live" aria-hidden="true"></span><span class="state">Live</span></td>
+            </tr>
+            <tr>
+              <th scope="row" class="name"><a href="https://closereading.classroomtools.io/">Close Reader</a></th>
+              <td class="tagline">Tag and annotate passages of a shared text in class</td>
+              <td class="status"><span class="dot live" aria-hidden="true"></span><span class="state">Live</span></td>
+            </tr>
+            <tr>
+              <th scope="row" class="name"><a href="https://constellation.classroomtools.io">Constellation Board</a></th>
               <td class="tagline">Place images in relation. Find what connects them.</td>
-              <td class="status"><span class="dot live"></span><span class="state">Live</span></td>
+              <td class="status"><span class="dot live" aria-hidden="true"></span><span class="state">Live</span></td>
             </tr>
             <tr>
-              <td class="name"><a href="https://heatmap.classroomtools.io">Attention Heatmap</a></td>
-              <td class="tagline">Make looking visible across a whole class</td>
-              <td class="status"><span class="dot live"></span><span class="state">Live</span></td>
+              <th scope="row" class="name"><a href="https://heatmap.classroomtools.io">Attention Heatmap</a></th>
+              <td class="tagline">See where a class looks first in an image</td>
+              <td class="status"><span class="dot live" aria-hidden="true"></span><span class="state">Live</span></td>
             </tr>
             <tr>
-              <td class="name"><a href="https://curatewith.art">curatewith.art</a></td>
+              <th scope="row" class="name"><a href="https://curatewith.art">curatewith.art</a></th>
               <td class="tagline">A class-built, revisitable image bank</td>
-              <td class="status"><span class="dot live"></span><span class="state">Live</span></td>
+              <td class="status"><span class="dot live" aria-hidden="true"></span><span class="state">Live</span></td>
             </tr>
             <tr>
-              <td class="name"><a href="https://claude.ai/code/artifact/25b0b117-4acb-43b3-9603-f7df35a4f03b">Reflow</a></td>
-              <td class="tagline">Course planning that knows your calendar</td>
-              <td class="status"><span class="dot testing"></span><span class="state">Testing</span></td>
+              <th scope="row" class="name"><a href="https://reflow.classroomtools.io/">Reflow</a></th>
+              <td class="tagline">Plan a course against the school calendar</td>
+              <td class="status"><span class="dot testing" aria-hidden="true"></span><span class="state">Testing</span></td>
             </tr>
           </tbody>
         </table>
         <p>
-          The <a href="software.html">software page</a> has the full list and the source
-          repositories.
+          <a href="software.html">All software and source links</a>
         </p>
       </section>
 
       <section>
-        <p class="bold-label">Contact</p>
+        <h2>Contact</h2>
         <p class="gray">
           Most of this work is public, and I like hearing from teachers working on similar
           problems. Write any time:
@@ -167,13 +192,13 @@
         </p>
       </section>
 
-      <section class="foot">
+      <footer class="foot">
         <p>
           Doğan Arslanoğlu ·
           <a href="mailto:dogan.arslanoglu@gmail.com">dogan.arslanoglu@gmail.com</a> ·
           <a href="https://github.com/ohwowgreat">GitHub</a>
         </p>
-      </section>
+      </footer>
 
     </main>
 

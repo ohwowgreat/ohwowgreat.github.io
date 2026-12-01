@@ -9,10 +9,10 @@ Live at **[dogan.education](https://dogan.education)** (and at
 ## Structure
 
 ```
-index.html      About, with overview tables for the three sections
+index.html      About, a dated classroom example and indexes for the three sections
 teaching.html   Courses
-research.html   Teaching After the Feed and the course design workshop
-software.html   classroomtools.io, apps, and the repository index
+research.html   Teaching After the Feed, the 21CLHK talk and the course design workshop
+software.html   Classroom tools, apps and their source links
 style.css       Shared styles
 ```
 
@@ -31,8 +31,9 @@ sidebar, so a nav change has to be made in all four.
   add it there too if it belongs on the front page.
 - **Status dot:** `<span class="dot live">`, `dot testing`, or `dot dev`, with the
   matching word in the `state` span beside it. An entry with no public URL keeps
-  its name as plain text instead of a link.
-- **Bio:** the two paragraphs at the top of [`index.html`](index.html).
+  its name as plain text. Link source code as “Source” next to the description.
+- **Bio and classroom example:** the opening sections of [`index.html`](index.html).
+  The thumbnail in `assets/painting-notes-example.jpg` shows the [public example board](https://classroomtools.io/apps/painting-notes/?example=1).
 - **Courses:** each course is a `<section>` in [`teaching.html`](teaching.html)
   with an `id` that the front page links to.
 - **Colors and type:** the top of [`style.css`](style.css).

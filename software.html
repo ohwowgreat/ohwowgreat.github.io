@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Software · Doğan Arslanoğlu</title>
-  <meta name="description" content="Classroom software by Doğan Arslanoğlu: the classroomtools.io collection, curatewith.art, Cadence LMS, ExamLock, and the source repositories on GitHub." />
+  <meta name="description" content="Classroom software by Doğan Arslanoğlu, including Painting Notes, Scene Notes, Close Reader, Cadence LMS and Reflow, with links to the tools and their source." />
 
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Software · Doğan Arslanoğlu" />
-  <meta property="og:description" content="The classroomtools.io collection, curatewith.art, Cadence LMS, ExamLock, and the source repositories on GitHub." />
+  <meta property="og:description" content="Painting Notes, Scene Notes and other classroom tools, with working examples and source links." />
   <meta property="og:url" content="https://dogan.education/software.html" />
 
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>" />
@@ -18,10 +18,11 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <div class="topbar">
+  <header class="topbar">
     <a href="index.html">Doğan Arslanoğlu</a>
-  </div>
+  </header>
 
   <div class="frame">
 
@@ -40,9 +41,9 @@
           <ul>
             <li><a href="https://classroomtools.io">classroomtools.io</a></li>
             <li><a href="https://curatewith.art">curatewith.art</a></li>
-            <li><a href="https://lms-app-lime-eight.vercel.app">Cadence LMS</a></li>
-            <li><a href="https://github.com/ohwowgreat/Lockdown-Browser">ExamLock</a></li>
-            <li><a href="https://claude.ai/code/artifact/25b0b117-4acb-43b3-9603-f7df35a4f03b">Reflow</a></li>
+            <li><a href="https://lms.classroomtools.io/">Cadence LMS</a></li>
+            <li><a href="https://exam.classroomtools.io/">ExamLock</a></li>
+            <li><a href="https://reflow.classroomtools.io/">Reflow</a></li>
           </ul>
         </div>
         <div class="group group-extra">
@@ -55,138 +56,104 @@
       </nav>
     </aside>
 
-    <main>
+    <main id="main-content" tabindex="-1">
 
       <section>
         <h1>Software</h1>
         <p>
-          Each of these began as a need in a particular lesson. Everything here has run in
-          front of my own classes, and I publish the source on principle: a tool built for my
-          room should be usable in anyone else's, and a teacher should be able to read what a
-          piece of classroom software does before putting students in front of it.
+          Each of these began as a need in a particular lesson. I share the code where I can
+          so another teacher can see how a tool works before using it with a class.
         </p>
       </section>
 
       <section>
-        <p class="bold-label">classroomtools.io</p>
+        <h2 id="classroom-tools">classroomtools.io</h2>
         <p>
-          The collection of classroom tools built from
-          <a href="research.html">Teaching After the Feed</a>, collected at
-          <a href="https://classroomtools.io">classroomtools.io</a>.
+          These tools grew out of <a href="research.html#teaching-after-the-feed">Teaching After the Feed</a>.
+          <a href="https://classroomtools.io/">Browse the full catalogue</a> ·
+          <a href="https://github.com/ohwowgreat/classroomtools.io">Catalogue source</a>
         </p>
-        <table class="list">
+        <table role="table" class="list tools" aria-labelledby="classroom-tools">
           <tbody>
             <tr>
-              <td class="name"><a href="https://closereading.classroomtools.io">Close Reading</a></td>
-              <td class="tagline">Structured visual analysis before interpretation</td>
-              <td class="status"><span class="dot live"></span><span class="state">Live</span></td>
+              <th scope="row" class="name"><a href="https://classroomtools.io/apps/painting-notes/">Painting Notes</a></th>
+              <td class="tagline">Pin observations and questions to details in a painting.
+                <a class="source" href="https://github.com/ohwowgreat/classroomtools.io/tree/main/public/apps/painting-notes" aria-label="Source for Painting Notes">Source</a></td>
+              <td class="status"><span class="dot live" aria-hidden="true"></span><span class="state">Live</span></td>
             </tr>
             <tr>
-              <td class="name"><a href="https://constellation.classroomtools.io">Constellation Board</a></td>
-              <td class="tagline">Place images in relation. Find what connects them.</td>
-              <td class="status"><span class="dot live"></span><span class="state">Live</span></td>
+              <th scope="row" class="name"><a href="https://classroomtools.io/apps/scene-notes/">Scene Notes</a></th>
+              <td class="tagline">Keep timestamped notes during a film screening.
+                <a class="source" href="https://github.com/ohwowgreat/classroomtools.io/tree/main/public/apps/scene-notes" aria-label="Source for Scene Notes">Source</a></td>
+              <td class="status"><span class="dot live" aria-hidden="true"></span><span class="state">Live</span></td>
             </tr>
             <tr>
-              <td class="name"><a href="https://heatmap.classroomtools.io">Attention Heatmap</a></td>
-              <td class="tagline">Make looking visible across a whole class</td>
-              <td class="status"><span class="dot live"></span><span class="state">Live</span></td>
+              <th scope="row" class="name"><a href="https://closereading.classroomtools.io/">Close Reader</a></th>
+              <td class="tagline">Tag and annotate passages of a shared text in class.
+                <a class="source" href="https://github.com/ohwowgreat/close-reader" aria-label="Source for Close Reader">Source</a></td>
+              <td class="status"><span class="dot live" aria-hidden="true"></span><span class="state">Live</span></td>
             </tr>
             <tr>
-              <td class="name"><a href="https://github.com/ohwowgreat/jpegdegradation">JPEG Degradation</a></td>
-              <td class="tagline">Watch an image lose data every time it is saved</td>
-              <td class="status"><span class="dot live"></span><span class="state">Live</span></td>
+              <th scope="row" class="name"><a href="https://constellation.classroomtools.io">Constellation Board</a></th>
+              <td class="tagline">Place images in relation. Find what connects them.
+                <a class="source" href="https://github.com/ohwowgreat/Constellation-Board" aria-label="Source for Constellation Board">Source</a></td>
+              <td class="status"><span class="dot live" aria-hidden="true"></span><span class="state">Live</span></td>
+            </tr>
+            <tr>
+              <th scope="row" class="name"><a href="https://heatmap.classroomtools.io">Attention Heatmap</a></th>
+              <td class="tagline">See where a class looks first in an image.
+                <a class="source" href="https://github.com/ohwowgreat/attention-heatmap" aria-label="Source for Attention Heatmap">Source</a></td>
+              <td class="status"><span class="dot live" aria-hidden="true"></span><span class="state">Live</span></td>
+            </tr>
+            <tr>
+              <th scope="row" class="name">The Travelling Image</th>
+              <td class="tagline">The JPEG Degradation demo shows what repeated saves do to an image.
+                <a href="https://classroomtools.io/jpeg-degradation">Project overview</a>
+                <a class="source" href="https://github.com/ohwowgreat/jpegdegradation" aria-label="Source for The Travelling Image">Source</a></td>
+              <td class="status"><span class="dot live" aria-hidden="true"></span><span class="state">Live</span></td>
             </tr>
           </tbody>
         </table>
       </section>
 
       <section>
-        <p class="bold-label">Apps &amp; platforms</p>
-        <table class="list">
+        <h2 id="apps-platforms">Apps &amp; platforms</h2>
+        <table role="table" class="list tools" aria-labelledby="apps-platforms">
           <tbody>
             <tr>
-              <td class="name"><a href="https://curatewith.art">curatewith.art</a></td>
-              <td class="tagline">A collaborative art-browsing tool built on open museum collections</td>
-              <td class="status"><span class="dot live"></span><span class="state">Live</span></td>
+              <th scope="row" class="name"><a href="https://curatewith.art">curatewith.art</a></th>
+              <td class="tagline">A collaborative art-browsing tool built on open museum collections.
+                <a class="source" href="https://github.com/ohwowgreat/curatewith-art" aria-label="Source for curatewith.art">Source</a></td>
+              <td class="status"><span class="dot live" aria-hidden="true"></span><span class="state">Live</span></td>
             </tr>
             <tr>
-              <td class="name"><a href="https://lms-app-lime-eight.vercel.app">Cadence LMS</a></td>
+              <th scope="row" class="name"><a href="https://lms.classroomtools.io/">Cadence LMS</a></th>
               <td class="tagline">A teacher-facing learning management system for any subject or course</td>
-              <td class="status"><span class="dot testing"></span><span class="state">Testing</span></td>
+              <td class="status"><span class="dot testing" aria-hidden="true"></span><span class="state">Testing</span></td>
             </tr>
             <tr>
-              <td class="name"><a href="https://github.com/ohwowgreat/Lockdown-Browser">ExamLock</a></td>
-              <td class="tagline">Fullscreen exams with a teacher dashboard and a locked-down student view</td>
-              <td class="status"><span class="dot testing"></span><span class="state">Testing</span></td>
+              <th scope="row" class="name"><a href="https://exam.classroomtools.io/">ExamLock</a></th>
+              <td class="tagline">Fullscreen exams with a teacher dashboard and a locked-down student view.
+                <a class="source" href="https://github.com/ohwowgreat/Lockdown-Browser" aria-label="Source for ExamLock">Source</a></td>
+              <td class="status"><span class="dot testing" aria-hidden="true"></span><span class="state">Testing</span></td>
             </tr>
             <tr>
-              <td class="name"><a href="https://claude.ai/code/artifact/25b0b117-4acb-43b3-9603-f7df35a4f03b">Reflow</a></td>
-              <td class="tagline">Course planning that knows your calendar</td>
-              <td class="status"><span class="dot testing"></span><span class="state">Testing</span></td>
+              <th scope="row" class="name"><a href="https://reflow.classroomtools.io/">Reflow</a></th>
+              <td class="tagline">Plan a course against the school calendar.
+                <a class="source" href="https://github.com/ohwowgreat/reflow" aria-label="Source for Reflow">Source</a></td>
+              <td class="status"><span class="dot testing" aria-hidden="true"></span><span class="state">Testing</span></td>
             </tr>
           </tbody>
         </table>
       </section>
 
-      <section>
-        <p class="bold-label">On GitHub</p>
-        <p>
-          The source lives at
-          <a href="https://github.com/ohwowgreat">github.com/ohwowgreat</a>. A selection:
-        </p>
-        <table class="list">
-          <tbody>
-            <tr>
-              <td class="name"><a href="https://github.com/ohwowgreat/close-reader">close-reader</a></td>
-              <td class="tagline">Live annotation for any shared text</td>
-            </tr>
-            <tr>
-              <td class="name"><a href="https://github.com/ohwowgreat/Constellation-Board">Constellation-Board</a></td>
-              <td class="tagline">Warburg-style image arrangement</td>
-            </tr>
-            <tr>
-              <td class="name"><a href="https://github.com/ohwowgreat/attention-heatmap">attention-heatmap</a></td>
-              <td class="tagline">First-glance heatmaps for images and artworks</td>
-            </tr>
-            <tr>
-              <td class="name"><a href="https://github.com/ohwowgreat/jpegdegradation">jpegdegradation</a></td>
-              <td class="tagline">Lossy compression, step by step, in front of a class</td>
-            </tr>
-            <tr>
-              <td class="name"><a href="https://github.com/ohwowgreat/curatewith-art">curatewith-art</a></td>
-              <td class="tagline">The source for curatewith.art</td>
-            </tr>
-            <tr>
-              <td class="name"><a href="https://github.com/ohwowgreat/Lockdown-Browser">Lockdown-Browser</a></td>
-              <td class="tagline">The source for ExamLock</td>
-            </tr>
-            <tr>
-              <td class="name"><a href="https://github.com/ohwowgreat/classroomtools.io">classroomtools.io</a></td>
-              <td class="tagline">The source for the tools site</td>
-            </tr>
-            <tr>
-              <td class="name"><a href="https://github.com/ohwowgreat/course-design-workshop">course-design-workshop</a></td>
-              <td class="tagline">Materials from the course design workshop</td>
-            </tr>
-            <tr>
-              <td class="name"><a href="https://github.com/ohwowgreat/teaching-materials">teaching-materials</a></td>
-              <td class="tagline">Art Appreciation lesson plans and handouts</td>
-            </tr>
-            <tr>
-              <td class="name"><a href="https://github.com/ohwowgreat/media-studies-intro">media-studies-intro</a></td>
-              <td class="tagline">A TikTok-style introduction page for Cambridge 9607 Media Studies</td>
-            </tr>
-          </tbody>
-        </table>
-      </section>
-
-      <section class="foot">
+      <footer class="foot">
         <p>
           Doğan Arslanoğlu ·
           <a href="mailto:dogan.arslanoglu@gmail.com">dogan.arslanoglu@gmail.com</a> ·
           <a href="https://github.com/ohwowgreat">GitHub</a>
         </p>
-      </section>
+      </footer>
 
     </main>
 

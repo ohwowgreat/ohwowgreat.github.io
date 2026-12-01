@@ -1,0 +1,21 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "files": [
+          "index.html",
+          "research.html",
+          "software.html",
+          "style.css",
+          "teaching.html"
+        ],
+        "createdAt": "2026-12-01T08:25:24.136Z",
+        "reason": "The original dogan.education stylesheet specifies Inter, and the approved design review calls for preserving the site typography."
+      }
+    ]
+  }
+}
